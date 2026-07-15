@@ -49,7 +49,7 @@ fn main() -> anyhow::Result<()> {
         std::env::set_var(
             "XDG_DATA_DIRS",
             format!(
-                "XDG_DATA_DIRS={}:{}",
+                "{}:{}",
                 parent.join("usr/share").display(),
                 std::env::var("XDG_DATA_DIRS").unwrap_or_default()
             ),
